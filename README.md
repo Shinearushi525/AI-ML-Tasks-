@@ -2,7 +2,7 @@
 
 # 🧠 Machine Learning Mini Projects
 
-### Two beginner-to-intermediate ML projects built with Python & scikit-learn
+### ML projects built with Python & scikit-learn
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
@@ -10,20 +10,6 @@
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 </div>
-
----
-
-## 📑 Table of Contents
-
-- [Overview](#-overview)
-- [Project 1 — Student Performance Predictor](#-project-1--student-performance-predictor)
-- [Project 2 — Flower Classifier](#-project-2--flower-classifier)
-- [Tech Stack](#-tech-stack)
-- [Project Structure](#-project-structure)
-- [Getting Started](#-getting-started)
-- [Results at a Glance](#-results-at-a-glance)
-- [Key Learnings](#-key-learnings)
-- [License](#-license)
 
 ---
 
@@ -184,26 +170,6 @@ Scaled all features to a 0–1 range with `MinMaxScaler`, re-trained k-NN, and r
 └── README.md
 ```
 
----
-
-## 🚀 Getting Started
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
-
-# 2. Install dependencies
-pip install pandas scikit-learn matplotlib
-
-# 3. Run any task script
-python project-1-student-performance/task1_data_exploration.py
-```
-
-> 💡 No external downloads needed — the Iris dataset ships built-in with scikit-learn.
-
----
-
 ## 📊 Results at a Glance
 
 | Task | Model | Result |
@@ -230,8 +196,11 @@ This project is licensed under the **MIT License** — feel free to use, modify,
 
 ---
 
-<div align="center">
+## 🔗 Let's Connect
 
-Made with 🐍 Python and ☕ curiosity
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arushi%20Garg-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arushi-garg525/)
+[![GitHub](https://img.shields.io/badge/GitHub-Shinearushi525-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shinearushi525)
+[![Email](https://img.shields.io/badge/Email-arushigarg525@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Arushigarg525@gmail.com)
 
+---
 </div>
